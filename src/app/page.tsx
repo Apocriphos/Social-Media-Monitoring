@@ -2,9 +2,9 @@
 
 import { useState } from 'react';
 
-import SearchBar from './searchbar';
-import Navbar from './navbar';
-import QueryStats from './query-stats';
+import SearchBar from './components/searchbar';
+import Navbar from './components/navbar';
+import QueryStats from './components/query-stats';
 
 export default function Home() {
 
