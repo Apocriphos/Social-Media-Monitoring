@@ -4,6 +4,8 @@ import { useState } from 'react';
 
 import Navbar from './components/navbar';
 import QueryStats from './components/query-stats';
+import SearchBar from './components/searchbar';
+
 
 export default function Home() {
 
@@ -17,6 +19,7 @@ export default function Home() {
 
 
       <main className='col-span-8 my-3 py-3 rounded bg-slate-900'>
+        <SearchBar></SearchBar>
         <p className='text-center mt-5'>main content</p>
       </main>
 
