@@ -1,6 +1,5 @@
 "use client"
 
-import { Bubblegum_Sans } from 'next/font/google';
 import React, { useState } from 'react';
 
 interface Keyword {
@@ -12,7 +11,6 @@ const items: Keyword[] = [
   { id: 1, name: 'Ford Europe'},
   { id: 2, name: 'Ford USA'},
   { id: 3, name: 'Ford Asia'},
-  // Add more items as needed
 ];
 
 const SearchBar: React.FC = () => {
